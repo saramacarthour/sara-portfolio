@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sara MacArthur · Portfolio</title>
+<meta name="description" content="Explore Sara MacArthur’s portfolio, desktop and mobile designs, and interactive portfolio assistant.">
+<link rel="stylesheet" href="style.css">
+<script defer src="knowledge.js"></script><script defer src="app.js"></script>
+</head><body id="home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="star" viewBox="0 0 24 24"><path d="M10 4Q10 13 1 14Q10 14 10 23Q11 14 19 14Q11 13 10 4M19 0Q19 5 14 6Q19 6 19 11Q20 6 24 6Q20 5 19 0" fill="currentColor"/></symbol>
+</defs></svg>
+<header><div class="wrap top"><a class="brand" href="#home"><b>SM<span>.</span></b> Sara MacArthur</a>
+<nav id="links"><a href="#about">About</a><a href="#work">Projects</a><a href="#design">Wireframes</a><a href="#contact">Contact</a></nav>
+<button class="blue" data-chat><svg><use href="#star"/></svg> Ask AI</button><button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu">☰</button></div></header>
+<main>
+<section class="hero wrap"><div><div class="label"><i></i> Student portfolio</div>
+<h1>Hi, I’m <span>Sara<br>MacArthur.</span></h1>
+<p>I’m a student exploring web design and AI. I built this portfolio so you can browse my work or ask about it in your own words.</p>
+<div class="actions"><a class="btn blue" href="#work">Explore projects ↓</a><a class="btn" href="Sara_MacArthur_CV.html" download>Download CV ⇩</a></div></div>
+<div class="art"><svg viewBox="0 0 540 480" role="img" aria-label="Blue paper plane flying along a looping route over a circular grid">
+<defs><pattern id="dots" x="0" y="0" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#81acf5"/></pattern>
+<linearGradient id="sky" x1="0" x2=".8" y2="1"><stop stop-color="#f2f8ff"/><stop offset="1" stop-color="#bad8ff"/></linearGradient>
+<linearGradient id="paper" x1="0" y1=".6" x2="1" y2=".2"><stop stop-color="#3277f7"/><stop offset="1" stop-color="#0039c6"/></linearGradient></defs>
+<circle cx="289" cy="235" r="198" fill="url(#sky)"/><circle cx="289" cy="235" r="219" stroke="#c3daff" fill="none"/>
+<path fill="url(#dots)" d="M26 42H248V158H26zM380 294H529V432H380z"/>
+<path d="M8 388C127 444 210 305 126 313C65 318 112 457 238 292" fill="none" stroke="#2656b6" stroke-width="2.5" stroke-dasharray="7 8"/>
+<g transform="rotate(-7 292 210)">
+<path d="M94 184L475 97L207 239Z" fill="#669ffc"/><path d="M207 239L475 97L231 337Z" fill="#123599"/><path d="M231 337L248 252L475 97Z" fill="#83baff"/><path d="M248 252L475 97L371 365Z" fill="url(#paper)"/><path d="M94 184L475 97L207 239L475 97L248 252" fill="none" stroke="white" opacity=".75" stroke-width="2"/></g>
+<g color="#215fd0"><use href="#star" x="128" y="82" width="48" height="48"/><use href="#star" x="442" y="281" width="32" height="32"/></g>
+<g font-family="monospace" font-size="16" font-weight="bold" fill="#174693">
+<g transform="translate(54 232) rotate(-8)"><rect width="91" height="47" rx="13" fill="white" stroke="#bed4ff"/><text x="19" y="30">UI/UX</text></g>
+<g transform="translate(340 385) rotate(5)"><rect width="110" height="44" rx="13" fill="#102d66"/><text fill="white" x="19" y="28">&lt;code/&gt;</text></g></g></svg></div></section>
+<section class="band" id="about"><div class="wrap split"><div><small>01 / About me</small><h2>What I work with</h2></div><div><p>I start with a wireframe in Figma, then turn the screens into a website. My current project explores how a conversation can help visitors find the right information.</p><div class="tags"><span>HTML & CSS</span><span>JavaScript</span><span>UI / UX design</span><span>Communication</span></div></div></div></section>
+<section class="wrap block" id="work"><small>02 / Selected work</small><h2>Two ways to explore my work</h2>
+<div class="cards"><article><div class="preview"><img src="desktop.png" alt="Sara’s original desktop layout"></div>
+<div class="pad"><small>01 &nbsp; / &nbsp; Web design</small><h3>Personal Portfolio Website</h3><p>From a single desktop page to four mobile screens. See how the layout changes with the device.</p><a href="#design">Inspect wireframes ↘</a></div></article>
+<article><div class="preview dark"><div class="mock"><div>Which projects has Sara built?</div><div><svg><use href="#star"/></svg> This website and the assistant you’re talking to.</div></div></div>
+<div class="pad"><small>02 &nbsp; / &nbsp; Conversational UI</small><h3>Portfolio AI Assistant</h3><p>Ask about a design decision, compare projects or follow up in English or Roman Urdu.</p><button class="link" data-chat>Try the assistant ↗</button></div></article></div></section>
+<section class="band" id="design"><div class="wrap block"><small>03 / Design process</small><div class="heading"><h2>Original wireframes</h2><div class="switch"><button data-view="desktop" aria-pressed="true">Desktop</button><button data-view="mobile" aria-pressed="false">Mobile</button></div></div>
+<p id="caption">One scrolling page · 1280 × 2510 px</p>
+<div class="bar"><a id="full" href="desktop.png" target="_blank" rel="noopener">Full size ↗</a><a id="save" href="desktop.png" download>Save PNG ↓</a><a id="fig" href="https://www.figma.com/design/QUPRrrNpaXGm6z3GJco1Ns/?node-id=1-10" target="_blank" rel="noopener">Figma ↗</a></div>
+<div id="canvas" tabindex="0" aria-label="Scrollable wireframe"><img id="wire" src="desktop.png" alt="Original desktop wireframe"></div>
+<p class="note" id="hint">Scroll inside the preview to see the full layout. The original drawings include placeholder content.</p>
+</div></section>
+<section id="contact" class="wrap block split"><div><small>04 / Contact</small><h2>Get in touch</h2><p id="contactText"><a href="mailto:sarahmaclsp@gmail.com">sarahmaclsp@gmail.com ↗</a><br>Open a draft in your email app and press Send there, or copy your message into webmail.</p></div>
+<form id="draft"><label>Your name<input name="name" maxlength="75" required></label><label>Email<input type="email" name="email" required maxlength="150"></label><label>Message<textarea rows="3" name="message" maxlength="900" required></textarea></label><button class="blue" id="email">Open email draft ↗</button> <button id="copy">Copy message</button><div id="feedback" role="status"></div></form></section>
+</main>
+<footer><div class="wrap top">© Sara MacArthur <a href="#home">Back to top ↑</a></div></footer>
+<button class="float blue" data-chat aria-label="Open portfolio assistant"><svg><use href="#star"/></svg> Ask Sara’s AI</button>
+<dialog id="assistant" aria-label="Portfolio AI assistant">
+<div class="chathead"><b><svg><use href="#star"/></svg> Portfolio assistant</b><button id="reset">Reset</button><button id="close" aria-label="Close chat">×</button></div>
+<div id="chatlog" role="log" aria-live="polite"></div>
+<div id="mode">Portfolio search · on this device</div>
+<form id="ask"><input aria-label="Ask a question" required maxlength="500" autocomplete="off" placeholder="Ask about Sara’s work…"><button class="blue" aria-label="Send question">↑</button></form>
+</dialog></body></html>

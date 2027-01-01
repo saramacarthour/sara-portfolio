@@ -1,0 +1,1 @@
+{"name":"sara-portfolio","private":true,"version":"1.0.0","scripts":{"test":"node tests/check.cjs && node tests/api.cjs && node tests/interface.cjs","start":"node local.cjs"}}
